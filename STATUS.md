@@ -13,8 +13,8 @@
 | --- | --- | --- |
 | Uploaded | done | this repository |
 | Explained | done | the README explains both fits and why the two predictions differ |
-| Practiced | done | the project is built, run, tested, and the plot was inspected |
-| Mastered | **not claimed** | would need a second, independent analysis on different data without following the project's recipe |
+| Practiced | **not recorded** | the rule is that this level needs Youssef to have solved an exercise himself; nothing stored here is evidence of that |
+| Mastered | **not recorded** | needs evidence beyond the level above, and the cell stays empty without it |
 
 ## The other four projects of the certification
 
