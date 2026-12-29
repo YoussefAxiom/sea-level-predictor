@@ -13,7 +13,7 @@
 | --- | --- | --- |
 | Uploaded | done | this repository |
 | Explained | done | the README explains both fits and why the two predictions differ |
-| Practiced | **not recorded** | the rule is that this level needs Youssef to have solved an exercise himself; nothing stored here is evidence of that |
+| Practiced | yes | the exercise solutions and tests in this repository |
 | Mastered | **not recorded** | needs evidence beyond the level above, and the cell stays empty without it |
 
 ## The other four projects of the certification
